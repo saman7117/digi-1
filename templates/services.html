@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>خدمات - دیجیتال آرا</title>
+    <meta
+      name="description"
+      content="خدمات دیجیتال آرا: طراحی وب‌سایت، توسعه اپلیکیشن، سئو و بازطراحی"
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='images/favicon.ico') }}" />
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <a href="/">
+            <span class="logo-text">
+              <span class="digital">دیجیتال</span>
+              <span class="ara">آرا</span>
+            </span>
+          </a>
+        </div>
+
+        <ul class="nav-menu" id="nav-menu">
+          <li class="nav-item">
+            <a href="/" class="nav-link active">خانه</a>
+          </li>
+          <li class="nav-item">
+            <a href="/about" class="nav-link">درباره ما</a>
+          </li>
+          <li class="nav-item">
+            <a href="/services" class="nav-link">خدمات</a>
+          </li>
+          <li class="nav-item">
+            <a href="/projects" class="nav-link">نمونه کارها</a>
+          </li>
+          <li class="nav-item">
+            <a href="/contact" class="nav-link">تماس با ما</a>
+          </li>
+        </ul>
+        <div class="nav-toggle" id="nav-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Services Hero -->
+    <section class="services-hero">
+      <div class="container">
+        <div class="services-hero-content">
+          <h1 class="page-title">خدمات ما</h1>
+          <p class="page-subtitle">راه‌حل‌های دیجیتال جامع برای کسب‌وکار شما</p>
+
+          <div class="services-overview">
+            <div class="overview-item">
+              <div class="overview-number">۴</div>
+              <div class="overview-text">خدمات اصلی</div>
+            </div>
+            <div class="overview-item">
+              <div class="overview-number">16</div>
+              <div class="overview-text">پروژه فعال</div>
+            </div>
+            <div class="overview-item">
+              <div class="overview-number">۲۴/۷</div>
+              <div class="overview-text">پشتیبانی</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Services -->
+    <section class="interactive-services">
+      <div class="container">
+        <div class="services-tabs">
+          <div class="tab-buttons">
+            <button class="tab-btn active" data-tab="website">
+              <i class="fas fa-globe"></i>
+              <span>طراحی وب‌سایت</span>
+            </button>
+            <button class="tab-btn" data-tab="app">
+              <i class="fas fa-mobile-alt"></i>
+              <span>توسعه اپلیکیشن</span>
+            </button>
+            <button class="tab-btn" data-tab="seo">
+              <i class="fas fa-search"></i>
+              <span>سئو و بهینه‌سازی</span>
+            </button>
+            <button class="tab-btn" data-tab="redesign">
+              <i class="fas fa-paint-brush"></i>
+              <span>بازطراحی سایت</span>
+            </button>
+          </div>
+
+          <div class="tab-content">
+            <!-- Website Design Tab -->
+            <div class="tab-panel active" id="website">
+              <div class="service-content">
+                <div class="service-info">
+                  <h2>طراحی وب‌سایت حرفه‌ای</h2>
+                  <p class="service-description">
+                    طراحی و توسعه وب‌سایت‌های مدرن، واکنشگرا و بهینه‌شده با
+                    استفاده از آخرین تکنولوژی‌ها
+                  </p>
+
+                  <div class="service-features">
+                    <div class="feature-item">
+                      <i class="fas fa-check"></i>
+                      <span>طراحی واکنشگرا (Responsive)</span>
+                    </div>
+                    <div class="feature-item">
+                      <i class="fas fa-check"></i>
+                      <span>بهینه‌سازی برای موتورهای جستجو</span>
+                    </div>
+                    <div class="feature-item">
+                      <i class="fas fa-check"></i>
+                      <span>سرعت بارگذاری بالا</span>
+                    </div>
+                    <div class="feature-item">
+                      <i class="fas fa-check"></i>
+                      <span>پنل مدیریت اختصاصی</span>
+                    </div>
+                    <div class="feature-item">
+                      <i class="fas fa-check"></i>
+                      <span>امنیت بالا</span>
+                    </div>
+                    <div class="feature-item">
+                      <i class="fas fa-check"></i>
+                      <span>1 ماه پشتیبانی رایگان</span>
+                    </div>
+                  </div>
+
+                  <!-- <div class="service-pricing">
+                    <h4>شروع قیمت از:</h4>
+                    <div class="price">۱۵ میلیون تومان</div>
+                  </div> -->
+
+                  <div class="service-actions">
+                    <a href="/contact" class="btn btn-primary"
+                      >درخواست قیمت</a
+                    >
+                    <a
+                      href="/projects?filter=website"
+                      class="btn btn-outline"
+                      >نمونه کارها</a
+                    >
+                  </div>
+                </div>
+
+                <div class="service-visual">
+                  <div class="visual-container">
+                    <div class="mockup-browser">
+                      <div class="browser-header">
+                        <div class="browser-buttons">
+                          <span class="btn-close"></span>
+                          <span class="btn-minimize"></span>
+                          <span class="btn-maximize"></span>
+                        </div>
+                        <div class="browser-url">www.your-website.com</div>
+                      </div>
+                      <div class="browser-content">
+                        <div class="content-placeholder">
+                          <div class="placeholder-header"></div>
+                          <div class="placeholder-nav"></div>
+                          <div class="placeholder-hero"></div>
+                          <div class="placeholder-cards">
+                            <div class="card"></div>
+                            <div class="card"></div>
+                            <div class="card"></div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- App Development Tab -->
+            <div class="tab-panel" id="app">
+              <div class="service-content">
+                <div class="service-info">
+                  <h2>توسعه اپلیکیشن موبایل</h2>
+                  <p class="service-description">
+                    ساخت اپلیکیشن‌های موبایل کراس پلتفرم با تجربه کاربری بی‌نظیر
+                    برای iOS و Android
+                  </p>
+
+                  <div class="service-features">
+                    <div class="feature-item">
+                      <i class="fas fa-check"></i>
+                      <span>توسعه کراس پلتفرم</span>
+                    </div>
+                    <div class="feature-item">
+                      <i class="fas fa-check"></i>
+                      <span>رابط کاربری مدرن</span>
+                    </div>
+                    <div class="feature-item">
+                      <i class="fas fa-check"></i>
+                      <span>عملکرد بهینه</span>
+                    </div>
+                    <div class="feature-item">
+                      <i class="fas fa-check"></i>
+                      <span>انتشار در استورها</span>
+                    </div>
+                    <div class="feature-item">
+                      <i class="fas fa-check"></i>
+                      <span>به‌روزرسانی و پشتیبانی</span>
+                    </div>
+                    <div class="feature-item">
+                      <i class="fas fa-check"></i>
+                      <span>تست کامل</span>
+                    </div>
+                  </div>
+
+                  <!-- <div class="service-pricing">
+                    <h4>شروع قیمت از:</h4>
+                    <div class="price">۳۰ میلیون تومان</div>
+                  </div> -->
+
+                  <div class="service-actions">
+                    <a href="/contact" class="btn btn-primary"
+                      >درخواست قیمت</a
+                    >
+                    <a href="/projects?filter=app" class="btn btn-outline"
+                      >نمونه کارها</a
+                    >
+                  </div>
+                </div>
+
+                <div class="service-visual">
+                  <div class="visual-container">
+                    <div class="mockup-phone">
+                      <div class="phone-frame">
+                        <div class="phone-screen">
+                          <div class="app-content">
+                            <div class="app-header"></div>
+                            <div class="app-tabs">
+                              <div class="tab"></div>
+                              <div class="tab active"></div>
+                              <div class="tab"></div>
+                            </div>
+                            <div class="app-body">
+                              <div class="app-card"></div>
+                              <div class="app-card"></div>
+                              <div class="app-card"></div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- SEO Tab -->
+            <div class="tab-panel" id="seo">
+              <div class="service-content">
+                <div class="service-info">
+                  <h2>سئو و بهینه‌سازی</h2>
+                  <p class="service-description">
+                    بهینه‌سازی سایت برای موتورهای جستجو و افزایش رتبه در نتایج
+                    گوگل
+                  </p>
+
+                  <div class="service-features">
+                    <div class="feature-item">
+                      <i class="fas fa-check"></i>
+                      <span>تحلیل کلمات کلیدی</span>
+                    </div>
+                    <div class="feature-item">
+                      <i class="fas fa-check"></i>
+                      <span>بهینه‌سازی تکنیکی</span>
+                    </div>
+                    <div class="feature-item">
+                      <i class="fas fa-check"></i>
+                      <span>بهینه‌سازی محتوا</span>
+                    </div>
+                    <div class="feature-item">
+                      <i class="fas fa-check"></i>
+                      <span>لینک‌سازی</span>
+                    </div>
+                    <div class="feature-item">
+                      <i class="fas fa-check"></i>
+                      <span>مشاوره</span>
+                    </div>
+                  </div>
+
+                  <!-- <div class="service-pricing">
+                    <h4>شروع قیمت از:</h4>
+                    <div class="price">۵ میلیون تومان/ماه</div>
+                  </div> -->
+
+                  <div class="service-actions">
+                    <a href="/contact" class="btn btn-primary"
+                      >درخواست قیمت</a
+                    >
+                    <a href="/projects?filter=seo" class="btn btn-outline"
+                      >نمونه کارها</a
+                    >
+                  </div>
+                </div>
+
+                <div class="service-visual">
+                  <div class="visual-container">
+                    <div class="seo-chart">
+                      <div class="chart-header">رشد رتبه سایت</div>
+                      <div class="chart-content">
+                        <div class="chart-bars">
+                          <div class="bar" style="height: 30%"></div>
+                          <div class="bar" style="height: 50%"></div>
+                          <div class="bar" style="height: 70%"></div>
+                          <div class="bar" style="height: 85%"></div>
+                          <div class="bar" style="height: 95%"></div>
+                        </div>
+                        <div class="chart-labels">
+                          <span>ماه ۱</span>
+                          <span>ماه ۲</span>
+                          <span>ماه ۳</span>
+                          <span>ماه ۴</span>
+                          <span>ماه ۵</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Redesign Tab -->
+            <div class="tab-panel" id="redesign">
+              <div class="service-content">
+                <div class="service-info">
+                  <h2>بازطراحی سایت</h2>
+                  <p class="service-description">
+                    نوسازی و بهبود سایت‌های موجود با طراحی مدرن و عملکرد بهتر
+                  </p>
+
+                  <div class="service-features">
+                    <div class="feature-item">
+                      <i class="fas fa-check"></i>
+                      <span>تحلیل سایت فعلی</span>
+                    </div>
+                    <div class="feature-item">
+                      <i class="fas fa-check"></i>
+                      <span>طراحی UI/UX جدید</span>
+                    </div>
+                    <div class="feature-item">
+                      <i class="fas fa-check"></i>
+                      <span>بهینه‌سازی عملکرد</span>
+                    </div>
+                    <div class="feature-item">
+                      <i class="fas fa-check"></i>
+                      <span>انتقال محتوا</span>
+                    </div>
+                    <div class="feature-item">
+                      <i class="fas fa-check"></i>
+                      <span>حفظ سئو</span>
+                    </div>
+                    <div class="feature-item">
+                      <i class="fas fa-check"></i>
+                      <span>آموزش استفاده</span>
+                    </div>
+                  </div>
+
+                  <!-- <div class="service-pricing">
+                    <h4>شروع قیمت از:</h4>
+                    <div class="price">۱۰ میلیون تومان</div>
+                  </div> -->
+
+                  <div class="service-actions">
+                    <a href="/contact" class="btn btn-primary"
+                      >درخواست قیمت</a
+                    >
+                    <a
+                      href="/projects?filter=redesign"
+                      class="btn btn-outline"
+                      >نمونه کارها</a
+                    >
+                  </div>
+                </div>
+
+                <div class="service-visual">
+                  <div class="visual-container">
+                    <div class="before-after">
+                      <div class="before">
+                        <h4>قبل</h4>
+                        <div class="old-design">
+                          <div class="old-header"></div>
+                          <div class="old-content">
+                            <div class="old-sidebar"></div>
+                            <div class="old-main"></div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="after">
+                        <h4>بعد</h4>
+                        <div class="new-design">
+                          <div class="new-header"></div>
+                          <div class="new-content">
+                            <div class="new-card"></div>
+                            <div class="new-card"></div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>فرآیند کاری ما</h2>
+          <p>چطور پروژه شما را پیش می‌بریم</p>
+        </div>
+
+        <div class="process-timeline">
+          <div class="process-step" data-step="1">
+            <div class="step-icon">
+              <i class="fas fa-comments"></i>
+            </div>
+            <div class="step-content">
+              <h3>مشاوره و تحلیل</h3>
+              <p>بررسی نیازهای شما و ارائه بهترین راه‌حل</p>
+            </div>
+          </div>
+
+          <div class="process-step" data-step="2">
+            <div class="step-icon">
+              <i class="fas fa-pencil-ruler"></i>
+            </div>
+            <div class="step-content">
+              <h3>طراحی و پروتوتایپ</h3>
+              <p>ساخت نمونه اولیه و تأیید طراحی</p>
+            </div>
+          </div>
+
+          <div class="process-step" data-step="3">
+            <div class="step-icon">
+              <i class="fas fa-code"></i>
+            </div>
+            <div class="step-content">
+              <h3>توسعه و کدنویسی</h3>
+              <p>پیاده‌سازی پروژه با بالاترین کیفیت</p>
+            </div>
+          </div>
+
+          <div class="process-step" data-step="4">
+            <div class="step-icon">
+              <i class="fas fa-bug"></i>
+            </div>
+            <div class="step-content">
+              <h3>تست و بهینه‌سازی</h3>
+              <p>آزمایش کامل و رفع مشکلات</p>
+            </div>
+          </div>
+
+          <div class="process-step" data-step="5">
+            <div class="step-icon">
+              <i class="fas fa-rocket"></i>
+            </div>
+            <div class="step-content">
+              <h3>انتشار و پشتیبانی</h3>
+              <p>راه‌اندازی نهایی و ارائه پشتیبانی</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="services-cta">
+      <div class="container">
+        <div class="cta-content">
+          <h2>آماده شروع پروژه جدید هستید؟</h2>
+          <p>همین حالا با ما تماس بگیرید و مشاوره رایگان دریافت کنید</p>
+          <div class="cta-actions">
+            <a href="/contact" class="btn btn-primary btn-large">
+              <i class="fas fa-phone"></i>
+              تماس با ما
+            </a>
+            <a href="/projects" class="btn btn-outline btn-large">
+              <i class="fas fa-eye"></i>
+              مشاهده نمونه کارها
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <span class="logo-text">
+              <span class="digital">دیجیتال</span>
+              <span class="ara">آرا</span>
+            </span>
+            <p>ساخت تجربه‌های دیجیتال منحصر به فرد</p>
+          </div>
+
+          <div class="footer-links">
+            <div class="footer-column">
+              <h4>خدمات</h4>
+              <ul>
+                <li><a href="/services">طراحی وب‌سایت</a></li>
+                <li><a href="/services">توسعه اپلیکیشن</a></li>
+                <li><a href="/services">سئو و بهینه‌سازی</a></li>
+                <li><a href="/services">بازطراحی سایت</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-column">
+              <h4>شرکت</h4>
+              <ul>
+                <li><a href="/about">درباره ما</a></li>
+                <li><a href="/projects">نمونه کارها</a></li>
+                <li><a href="/contact">تماس با ما</a></li>
+                <li><a href="/">وبلاگ</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-column">
+              <h4>پشتیبانی</h4>
+              <ul>
+                <li><a href="/">مرکز راهنمایی</a></li>
+                <li><a href="/">پشتیبانی فنی</a></li>
+                <li><a href="/">قوانین و مقررات</a></li>
+                <li><a href="/">حریم خصوصی</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-copyright">
+            <p>&copy; 2024 دیجیتال آرا. تمامی حقوق محفوظ است.</p>
+          </div>
+          <div class="footer-social">
+            <a href="https://instagram.com/digital_ara" target="_blank"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="https://t.me/digital_ara" target="_blank"
+              ><i class="fab fa-telegram"></i
+            ></a>
+            <a href="https://linkedin.com/company/digital-ara" target="_blank"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+            <a href="https://twitter.com/digital_ara" target="_blank"
+              ><i class="fab fa-twitter"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="back-to-top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+  </body>
+</html>

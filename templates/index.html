@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>دیجیتال آرا - طراحی وب سایت و اپلیکیشن مدرن</title>
+    <meta
+      name="description"
+      content="دیجیتال آرا - متخصص در طراحی وب‌سایت، اپلیکیشن، سئو و بازطراحی سایت‌های مدرن"
+    />
+    <meta
+      name="keywords"
+      content="طراحی سایت, اپلیکیشن, سئو, بازطراحی سایت, دیجیتال آرا"
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='images/favicon.ico') }}" />
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+  </head>
+  <body>
+    <!-- Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <a class="nav-logoImg" href="#home">
+            <img class="logoImg" src="{{ url_for('static', filename='images/longLogo.png') }}" alt="">
+          </a>
+        </div>
+
+        <ul class="nav-menu" id="nav-menu">
+          <li class="nav-item">
+            <a href="/" class="nav-link active">خانه</a>
+          </li>
+          <li class="nav-item">
+            <a href="/about" class="nav-link">درباره ما</a>
+          </li>
+          <li class="nav-item">
+            <a href="/services" class="nav-link">خدمات</a>
+          </li>
+          <li class="nav-item">
+            <a href="/projects" class="nav-link">نمونه کارها</a>
+          </li>
+          <li class="nav-item">
+            <a href="/contact" class="nav-link">تماس با ما</a>
+          </li>
+        </ul>
+        <div class="nav-toggle" id="nav-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-bg">
+        <div class="floating-shapes">
+          <div class="shape shape-1"></div>
+          <div class="shape shape-2"></div>
+          <div class="shape shape-3"></div>
+          <div class="shape shape-4"></div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <h1 class="hero-title">
+              <span class="title-line">ما</span>
+              <span class="title-line highlight">تجربه دیجیتال</span>
+              <span class="title-line">شما را متحول می‌کنیم</span>
+            </h1>
+            <p class="hero-description">
+              دیجیتال آرا با طراحی وب‌سایت‌های مدرن، اپلیکیشن‌های کاربرپسند و
+              خدمات سئو حرفه‌ای، کسب‌وکار شما را به دنیای دیجیتال می‌آورد
+            </p>
+            <div class="hero-buttons">
+              <a href="/projects" class="btn btn-primary">
+                <span>نمونه کارها</span>
+                <i class="fas fa-arrow-left"></i>
+              </a>
+              <a href="/contact" class="btn btn-outline">
+                <span>شروع پروژه</span>
+                <i class="fas fa-rocket"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="visual-container">
+              <div class="floating-card card-1">
+                <i class="fas fa-code"></i>
+                <span>توسعه وب</span>
+              </div>
+              <div class="floating-card card-2">
+                <i class="fas fa-mobile-alt"></i>
+                <span>اپلیکیشن</span>
+              </div>
+              <div class="floating-card card-3">
+                <i class="fas fa-search"></i>
+                <span>سئو</span>
+              </div>
+              <div class="floating-card card-4">
+                <i class="fas fa-paint-brush"></i>
+                <span>طراحی UI/UX</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <div class="scroll-text">مشاهده کنید</div>
+        <div class="scroll-arrow">
+          <i class="fas fa-chevron-down"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats & About Teaser -->
+    <section class="stats-about-teaser">
+      <div class="container">
+        <!-- Stats Counter -->
+        <div class="stats-section">
+          <div class="stats-grid">
+            <div class="stat-item">
+              <div class="stat-number" data-count="16">0</div>
+              <div class="stat-label">پروژه فعال</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number" data-count="98">0</div>
+              <div class="stat-label">درصد رضایت</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number" data-count="5">0</div>
+              <div class="stat-label">سال تجربه</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number" data-count="24">0</div>
+              <div class="stat-label">پشتیبانی</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- About Teaser -->
+        <div class="about-teaser">
+          <div class="teaser-content">
+            <h2>چرا دیجیتال آرا؟</h2>
+            <p>
+              ما با ترکیب خلاقیت، تکنولوژی روز و تجربه چندین ساله، پروژه‌های
+              دیجیتال شما را به بهترین شکل پیاده‌سازی می‌کنیم.
+            </p>
+            <div class="teaser-features">
+              <div class="feature">
+                <i class="fas fa-check"></i>
+                <span>طراحی مدرن و خلاقانه</span>
+              </div>
+              <div class="feature">
+                <i class="fas fa-check"></i>
+                <span>تجربه کاربری بی‌نظیر</span>
+              </div>
+              <div class="feature">
+                <i class="fas fa-check"></i>
+                <span>پشتیبانی تمام وقت</span>
+              </div>
+            </div>
+            <a href="/about" class="btn btn-primary">
+              <i class="fas fa-arrow-left"></i>
+              بیشتر بدانید
+            </a>
+          </div>
+          <div class="teaser-visual">
+            <div class="visual-placeholder">
+              <i class="fas fa-users"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Teaser -->
+    <section class="services-teaser">
+      <div class="container">
+        <div class="teaser-content">
+          <div class="services-intro">
+            <h2>خدمات ما</h2>
+            <p>راه‌حل‌های دیجیتال کاملی که کسب‌وکار شما را متحول می‌کند</p>
+          </div>
+
+          <div class="services-preview">
+            <div class="service-quick">
+              <i class="fas fa-laptop-code"></i>
+              <span>طراحی وب‌سایت</span>
+            </div>
+            <div class="service-quick">
+              <i class="fas fa-mobile-alt"></i>
+              <span>توسعه اپلیکیشن</span>
+            </div>
+            <div class="service-quick">
+              <i class="fas fa-search"></i>
+              <span>سئو و بهینه‌سازی</span>
+            </div>
+            <div class="service-quick">
+              <i class="fas fa-sync-alt"></i>
+              <span>بازطراحی سایت</span>
+            </div>
+          </div>
+
+          <div class="services-actions">
+            <a href="/services" class="btn btn-primary">
+              <i class="fas fa-arrow-left"></i>
+              مشاهده تمام خدمات
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">نمونه کارهای ما</h2>
+          <p class="section-subtitle">نگاهی به برخی از پروژه‌های موفق ما</p>
+        </div>
+
+        <div class="projects-grid">
+          <div class="project-card" data-category="website">
+            <div class="project-image">
+              <img src="{{ url_for('static', filename='images/project-1.jpg') }}" alt="پروژه 1" />
+              <div class="project-overlay">
+                <div class="project-actions">
+                  <a href="https://www.diocases.com/" class="project-link" target="_blank"
+                    ><i class="fas fa-external-link-alt"></i
+                  ></a>
+                  <a href="#" class="project-zoom"
+                    ><i class="fas fa-search-plus"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-info-title">سایت فروشگاهی مدرن</h3>
+              <p>طراحی و توسعه فروشگاه آنلاین با رابط کاربری پیشرفته</p>
+              <div class="project-tags">
+                <span class="tag">وبسایت</span>
+                <span class="tag">3 ماه</span>
+                <span class="tag">5 <i class="fas fa-star"></i></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-category="app">
+            <div class="project-image">
+              <img src="{{ url_for('static', filename='images/project-2.jpg') }}" alt="پروژه 2" />
+              <div class="project-overlay">
+                <div class="project-actions">
+                  <a href="https://tabarsamen.ir/" class="project-link" target="_blank"
+                    ><i class="fas fa-external-link-alt"></i
+                  ></a>
+                  <a href="#" class="project-zoom"
+                    ><i class="fas fa-search-plus"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-info-title">وبسایت و پرتال سهامداران</h3>
+              <p>وبسایت با پنل مدیریت پیشرفته و پورتال سهامداران با دسترسی آسان</p>
+              <div class="project-tags">
+                <span class="tag">وبسایت</span>
+                <span class="tag">3 ماه</span>
+                <span class="tag">4.8 <i class="fas fa-star"></i></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-category="website">
+            <div class="project-image">
+              <img src="{{ url_for('static', filename='images/project-3.jpg') }}" alt="پروژه 3" />
+              <div class="project-overlay">
+                <div class="project-actions">
+                  <a href="https://joveinsaham.ir/" class="project-link" target="_blank"
+                    ><i class="fas fa-external-link-alt"></i
+                  ></a>
+                  <a href="#" class="project-zoom"
+                    ><i class="fas fa-search-plus"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-info-title">پورتال سهامداران</h3>
+              <p>پورتال سهامداران با قابلیت گزارش‌گیری ادمین و مشاهده اطلاعات سهام</p>
+              <div class="project-tags">
+                <span class="tag">اپلیکیشن</span>
+                <span class="tag">4 ماه</span>
+                <span class="tag">5 <i class="fas fa-star"></i></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="projects-cta">
+          <a href="/projects" class="btn btn-primary"
+            >مشاهده همه پروژه‌ها</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="home-cta">
+      <div class="container">
+        <div class="cta-content">
+          <h2>آماده شروع پروژه جدید هستید؟</h2>
+          <p>با ما تماس بگیرید و مشاوره رایگان دریافت کنید</p>
+          <div class="cta-actions">
+            <a href="/contact" class="btn btn-primary btn-large">
+              <i class="fas fa-phone"></i>
+              تماس با ما
+            </a>
+            <a href="/services" class="btn btn-outline btn-large">
+              <i class="fas fa-eye"></i>
+              مشاهده خدمات
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <span class="logo-text">
+              <span class="digital">دیجیتال</span>
+              <span class="ara">آرا</span>
+            </span>
+            <p>ساخت تجربه‌های دیجیتال منحصر به فرد</p>
+          </div>
+
+          <div class="footer-links">
+            <div class="footer-column">
+              <h4>خدمات</h4>
+              <ul>
+                <li><a href="/services">طراحی وب‌سایت</a></li>
+                <li><a href="/services">توسعه اپلیکیشن</a></li>
+                <li><a href="/services">سئو و بهینه‌سازی</a></li>
+                <li><a href="/services">بازطراحی سایت</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-column">
+              <h4>شرکت</h4>
+              <ul>
+                <li><a href="/about">درباره ما</a></li>
+                <li><a href="/projects">نمونه کارها</a></li>
+                <li><a href="/contact">تماس با ما</a></li>
+                <li><a href="/">وبلاگ</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-column">
+              <h4>پشتیبانی</h4>
+              <ul>
+                <li><a href="/">مرکز راهنمایی</a></li>
+                <li><a href="/">پشتیبانی فنی</a></li>
+                <li><a href="/">قوانین و مقررات</a></li>
+                <li><a href="/">حریم خصوصی</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-copyright">
+            <p>&copy; 2024 دیجیتال آرا. تمامی حقوق محفوظ است.</p>
+          </div>
+          <div class="footer-social">
+            <a href="https://instagram.com/digital_ara" target="_blank"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="https://t.me/digital_ara" target="_blank"
+              ><i class="fab fa-telegram"></i
+            ></a>
+            <a href="https://linkedin.com/company/digital-ara" target="_blank"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+            <a href="https://twitter.com/digital_ara" target="_blank"
+              ><i class="fab fa-twitter"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="back-to-top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+  </body>
+</html>

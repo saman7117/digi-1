@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>نمونه کارها - دیجیتال آرا</title>
+    <meta
+      name="description"
+      content="مشاهده نمونه کارهای دیجیتال آرا در طراحی وب‌سایت، اپلیکیشن و پروژه‌های دیجیتال"
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='images/favicon.ico') }}" />
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <a href="/">
+            <span class="logo-text">
+              <span class="digital">دیجیتال</span>
+              <span class="ara">آرا</span>
+            </span>
+          </a>
+        </div>
+
+        <ul class="nav-menu" id="nav-menu">
+          <li class="nav-item">
+            <a href="/" class="nav-link">خانه</a>
+          </li>
+          <li class="nav-item">
+            <a href="/about" class="nav-link">درباره ما</a>
+          </li>
+          <li class="nav-item">
+            <a href="/services" class="nav-link">خدمات</a>
+          </li>
+          <li class="nav-item">
+            <a href="/projects" class="nav-link active">نمونه کارها</a>
+          </li>
+          <li class="nav-item">
+            <a href="/contact" class="nav-link">تماس با ما</a>
+          </li>
+        </ul>
+
+        <div class="nav-toggle" id="nav-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <div class="header-content">
+          <h1 class="page-title">نمونه کارهای ما</h1>
+          <p class="page-subtitle">
+            مجموعه‌ای از پروژه‌های موفق که با افتخار انجام داده‌ایم
+          </p>
+          <nav class="breadcrumb">
+            <a href="/">خانه</a>
+            <span>/</span>
+            <span>نمونه کارها</span>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-page">
+      <div class="container">
+        <!-- Enhanced Filter -->
+        <div class="projects-filter-enhanced">
+          <h3>فیلتر پروژه‌ها</h3>
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">
+              همه پروژه‌ها
+            </button>
+            <button class="filter-btn" data-filter="website">وب‌سایت</button>
+            <button class="filter-btn" data-filter="app">اپلیکیشن</button>
+            <button class="filter-btn" data-filter="ecommerce">باز طراحی</button>
+          </div>
+          <div class="project-count">
+            <span id="project-count">3</span> پروژه یافت شد
+          </div>
+        </div>
+
+        <!-- Extended Projects Grid -->
+        <div class="projects-grid-extended">
+          <div class="project-card-extended new" data-category="app">
+            <div class="project-image">
+              <img src="{{ url_for('static', filename='images/project-3.jpg') }}" alt="پروژه 3" />
+              <div class="project-overlay">
+                <div class="project-actions">
+                  <a href="https://joveinsaham.ir/" class="project-link" target="_blank"
+                    ><i class="fas fa-external-link-alt"></i
+                  ></a>
+                  <a href="#" class="project-zoom"
+                    ><i class="fas fa-search-plus"></i
+                  ></a>
+                </div>
+              </div>
+              <div class="project-badge">جدید</div>
+            </div>
+            <div class="project-info">
+              <div class="project-category">اپلیکیشن</div>
+              <h3>پورتال سهامداران</h3>
+              <p>
+                پورتال سهامداران با قابلیت گزارش‌گیری ادمین و مشاهده اطلاعات زنده سهام از سایت بورس
+              </p>
+              <div class="project-stats">
+                <div class="stat">
+                  <i class="fas fa-calendar"></i>
+                  <span>2 ماه پیش</span>
+                </div>
+                <div class="stat">
+                  <i class="fas fa-users"></i>
+                  <span>4 نفر</span>
+                </div>
+                <div class="stat">
+                  <i class="fas fa-star"></i>
+                  <span>5</span>
+                </div>
+              </div>
+              <div class="project-actions-bottom">
+                <a href="#" class="btn-small btn-outline">مشاهده جزئیات</a>
+                <a href="https://joveinsaham.ir/" target="_blank" class="btn-small btn-primary">نمایش آنلاین</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card-extended" data-category="website">
+            <div class="project-image">
+              <img src="{{ url_for('static', filename='images/project-2.jpg') }}" alt="پروژه 2" />
+              <div class="project-overlay">
+                <div class="project-actions">
+                  <a href="https://tabarsamen.ir/" class="project-link" target="_blank"
+                    ><i class="fas fa-external-link-alt"></i
+                  ></a>
+                  <a href="#" class="project-zoom"
+                    ><i class="fas fa-search-plus"></i
+                  ></a>
+                </div>
+              </div>
+              <div class="project-badge">جدید</div>
+            </div>
+            <div class="project-info">
+              <div class="project-category">وبسایت</div>
+              <h3>وبسایت و پرتال سهامداران</h3>
+              <p>
+                وبسایت دارای پنل ادمین کامل و پنل سهامداران با قابلیت گزارش گیری و
+                مشاهده اطلاعات سهام
+              </p>
+              <div class="project-stats">
+                <div class="stat">
+                  <i class="fas fa-calendar"></i>
+                  <span>بیش از 1 سال پیش</span>
+                </div>
+                <div class="stat">
+                  <i class="fas fa-users"></i>
+                  <span>5 نفر</span>
+                </div>
+                <div class="stat">
+                  <i class="fas fa-star"></i>
+                  <span>4.8</span>
+                </div>
+              </div>
+              <div class="project-actions-bottom">
+                <a href="#" class="btn-small btn-outline">مشاهده جزئیات</a>
+                <a href="https://tabarsamen.ir/" target="_blank" class="btn-small btn-primary">نمایش انلاین</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card-extended" data-category="website">
+            <div class="project-image">
+              <img src="{{ url_for('static', filename='images/project-1.jpg') }}" alt="پروژه 1" />
+              <div class="project-overlay">
+                <div class="project-actions">
+                  <a href="https://www.diocases.com/" class="project-link" target="_blank"
+                    ><i class="fas fa-external-link-alt"></i
+                  ></a>
+                  <a href="#" class="project-zoom"
+                    ><i class="fas fa-search-plus"></i
+                  ></a>
+                </div>
+              </div>
+              <div class="project-badge">جدید</div>
+            </div>
+            <div class="project-info">
+              <div class="project-category">وب‌سایت</div>
+              <h3>سایت فروشگاهی مدرن</h3>
+              <p>
+                طراحی و توسعه فروشگاه آنلاین با رابط کاربری پیشرفته و سیستم
+                پرداخت امن. این پروژه شامل پنل مدیریت کامل و سیستم موجودی
+                پیشرفته است.
+              </p>
+              <div class="project-stats">
+                <div class="stat">
+                  <i class="fas fa-calendar"></i>
+                  <span>8 ماه پیش</span>
+                </div>
+                <div class="stat">
+                  <i class="fas fa-users"></i>
+                  <span>3 نفر</span>
+                </div>
+                <div class="stat">
+                  <i class="fas fa-star"></i>
+                  <span>5.0</span>
+                </div>
+              </div>
+              <!-- <div class="project-tags">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">Stripe</span>
+              </div> -->
+              <div class="project-actions-bottom">
+                <a href="#" class="btn-small btn-outline">مشاهده جزئیات</a>
+                <a href="https://www.diocases.com/" target="_blank" class="btn-small btn-primary">نمایش آنلاین</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="projects-cta-section">
+          <h3>آماده شروع پروژه بعدی هستید؟</h3>
+          <p>
+            با تیم دیجیتال آرا در تماس باشید و پروژه ایده‌آل خود را شروع کنید
+          </p>
+          <a href="/contact" class="btn btn-primary">
+            <span>شروع پروژه</span>
+            <i class="fas fa-rocket"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <span class="logo-text">
+              <span class="digital">دیجیتال</span>
+              <span class="ara">آرا</span>
+            </span>
+            <p>ساخت تجربه‌های دیجیتال منحصر به فرد</p>
+          </div>
+
+          <div class="footer-links">
+            <div class="footer-column">
+              <h4>خدمات</h4>
+              <ul>
+                <li><a href="/services">طراحی وب‌سایت</a></li>
+                <li><a href="/services">توسعه اپلیکیشن</a></li>
+                <li><a href="/services">سئو و بهینه‌سازی</a></li>
+                <li><a href="/services">بازطراحی سایت</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-column">
+              <h4>شرکت</h4>
+              <ul>
+                <li><a href="/about">درباره ما</a></li>
+                <li><a href="/projects">نمونه کارها</a></li>
+                <li><a href="/contact">تماس با ما</a></li>
+                <li><a href="/">وبلاگ</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-column">
+              <h4>پشتیبانی</h4>
+              <ul>
+                <li><a href="/">مرکز راهنمایی</a></li>
+                <li><a href="/">پشتیبانی فنی</a></li>
+                <li><a href="/">قوانین و مقررات</a></li>
+                <li><a href="/">حریم خصوصی</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-copyright">
+            <p>&copy; 2024 دیجیتال آرا. تمامی حقوق محفوظ است.</p>
+          </div>
+          <div class="footer-social">
+            <a href="https://instagram.com/digital_ara" target="_blank"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="https://t.me/digital_ara" target="_blank"
+              ><i class="fab fa-telegram"></i
+            ></a>
+            <a href="https://linkedin.com/company/digital-ara" target="_blank"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+            <a href="https://twitter.com/digital_ara" target="_blank"
+              ><i class="fab fa-twitter"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="back-to-top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+  </body>
+</html>

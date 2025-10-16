@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>درباره ما - دیجیتال آرا</title>
+    <meta
+      name="description"
+      content="آشنایی با دیجیتال آرا - تیم، مأموریت و ارزش‌های ما در طراحی تجربه‌های دیجیتال منحصر به فرد"
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='images/favicon.ico') }}" />
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <a href="/">
+            <span class="logo-text">
+              <span class="digital">دیجیتال</span>
+              <span class="ara">آرا</span>
+            </span>
+          </a>
+        </div>
+
+        <ul class="nav-menu" id="nav-menu">
+          <li class="nav-item">
+            <a href="/" class="nav-link">خانه</a>
+          </li>
+          <li class="nav-item">
+            <a href="/about" class="nav-link active">درباره ما</a>
+          </li>
+          <li class="nav-item">
+            <a href="/services" class="nav-link">خدمات</a>
+          </li>
+          <li class="nav-item">
+            <a href="/projects" class="nav-link">نمونه کارها</a>
+          </li>
+          <li class="nav-item">
+            <a href="/contact" class="nav-link">تماس با ما</a>
+          </li>
+        </ul>
+
+        <div class="nav-toggle" id="nav-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="about-hero">
+      <div class="container">
+        <div class="about-hero-content">
+          <nav class="breadcrumb">
+            <a href="/">خانه</a>
+            <span>/</span>
+            <span>درباره ما</span>
+          </nav>
+          <h1 class="about-hero-title">
+            ما داستان تجربه‌های دیجیتال بی‌نظیر را می‌نویسیم
+          </h1>
+          <p class="about-hero-subtitle">
+            دیجیتال آرا با ترکیب خلاقیت، تکنولوژی و تجربه، کسب‌وکارها را به
+            آینده می‌برد
+          </p>
+          <div class="about-hero-stats">
+            <div class="hero-stat">
+              <div class="stat-number" data-count="5" data-suffix="+">0</div>
+              <div class="stat-label">سال تجربه</div>
+            </div>
+            <div class="hero-stat">
+              <div class="stat-number" data-count="16" data-suffix="+">0</div>
+              <div class="stat-label">پروژه فعال</div>
+            </div>
+            <div class="hero-stat">
+              <div class="stat-number" data-count="98" data-suffix="%">0</div>
+              <div class="stat-label">رضایت مشتری</div>
+            </div>
+            <div class="hero-stat">
+              <div class="stat-number" data-count="24">24/7</div>
+              <div class="stat-label">پشتیبانی</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="mission-vision">
+      <div class="container">
+        <div class="mission-vision-grid">
+          <div class="mission-card">
+            <div class="card-icon">
+              <i class="fas fa-rocket"></i>
+            </div>
+            <h3>مأموریت ما</h3>
+            <p>
+              تبدیل ایده‌های خلاقانه به تجربه‌های دیجیتال قدرتمند که کسب‌وکارها
+              را به رشد و موفقیت می‌رساند. ما معتقدیم هر کسب‌وکاری شایسته بهترین
+              حضور دیجیتال است.
+            </p>
+          </div>
+
+          <div class="vision-card">
+            <div class="card-icon">
+              <i class="fas fa-eye"></i>
+            </div>
+            <h3>چشم‌انداز ما</h3>
+            <p>
+              آینده‌ای که در آن هر کسب‌وکاری با ابزارهای دیجیتال پیشرفته، بتواند
+              تأثیر مثبتی در دنیا بگذارد. ما می‌خواهیم پیشرو در ایجاد راه‌حل‌های
+              نوآورانه دیجیتال باشیم.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="our-story">
+      <div class="container">
+        <div class="story-content">
+          <div class="story-text">
+            <h2 class="section-title">داستان ما</h2>
+            <div class="story-timeline">
+              <div class="timeline-item">
+                <div class="timeline-year">2019</div>
+                <div class="timeline-content">
+                  <h4>آغاز سفر</h4>
+                  <p>
+                    دیجیتال آرا با هدف ارائه خدمات طراحی وب مدرن و کاربرپسند
+                    تأسیس شد
+                  </p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-year">2020</div>
+                <div class="timeline-content">
+                  <h4>گسترش خدمات</h4>
+                  <p>
+                    افزودن خدمات توسعه اپلیکیشن موبایل و سئو به مجموعه خدمات
+                  </p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-year">2022</div>
+                <div class="timeline-content">
+                  <h4>رشد تیم</h4>
+                  <p>رسیدن به تیم چندین متخصص در زمینه‌های مختلف فناوری</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-year">2024</div>
+                <div class="timeline-content">
+                  <h4>نوآوری مداوم</h4>
+                  <p>ارائه راه‌حل‌های AI محور و تجربه کاربری پیشرفته</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="story-visual">
+            <div class="story-image">
+              <div class="story-stats">
+                <div
+                  class="floating-stat"
+                  data-aos="fade-up"
+                  data-aos-delay="100"
+                >
+                  <i class="fas fa-users"></i>
+                  <span>چندین متخصص</span>
+                </div>
+                <div
+                  class="floating-stat"
+                  data-aos="fade-up"
+                  data-aos-delay="200"
+                >
+                  <i class="fas fa-code"></i>
+                  <span>10+ تکنولوژی</span>
+                </div>
+                <div
+                  class="floating-stat"
+                  data-aos="fade-up"
+                  data-aos-delay="300"
+                >
+                  <i class="fas fa-globe"></i>
+                  <span>خدمات چند زبانه</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="our-values">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">ارزش‌های ما</h2>
+          <p class="section-subtitle">اصولی که راه ما را روشن می‌کنند</p>
+        </div>
+
+        <div class="values-grid">
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-lightbulb"></i>
+            </div>
+            <h3>نوآوری</h3>
+            <p>
+              همیشه به دنبال راه‌حل‌های خلاقانه و متفاوت هستیم که تجربه کاربری
+              را به سطح جدیدی ببرد
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-handshake"></i>
+            </div>
+            <h3>اعتماد</h3>
+            <p>
+              روابط بلندمدت با مشتریان بر پایه شفافیت، صداقت و تعهد به کیفیت بنا
+              می‌کنیم
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-medal"></i>
+            </div>
+            <h3>کیفیت</h3>
+            <p>
+              در هر پروژه، بالاترین استانداردهای کیفی را رعایت می‌کنیم و از هیچ
+              تلاشی دریغ نمی‌کنیم
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-users"></i>
+            </div>
+            <h3>همکاری</h3>
+            <p>
+              موفقیت در کار تیمی است؛ با مشتریان و یکدیگر همکاری صمیمانه و مؤثر
+              داریم
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <h3>رشد</h3>
+            <p>
+              یادگیری مداوم و توسعه مهارت‌ها برای ارائه بهترین خدمات به مشتریان
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-heart"></i>
+            </div>
+            <h3>تعهد</h3>
+            <p>
+              به موفقیت مشتریان متعهدیم و تا رسیدن به اهدافشان در کنارشان
+              می‌مانیم
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="our-team">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">تیم ما</h2>
+          <p class="section-subtitle">افرادی که دیجیتال آرا را می‌سازند</p>
+        </div>
+
+        <div class="team-grid">
+          <div class="team-member">
+            <div class="member-avatar">
+              <div class="avatar-placeholder">
+                <i class="fas fa-user"></i>
+              </div>
+            </div>
+            <div class="member-info">
+              <h4>علی هوشیار خوشدل</h4>
+              <p class="member-role">مدیر عامل و معمار راه‌حل</p>
+              <p class="member-bio">
+                با 8 سال تجربه در زمینه توسعه وب و مدیریت پروژه، رهبری تیم را بر
+                عهده دارد
+              </p>
+              <div class="member-social">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="team-member">
+            <div class="member-avatar">
+              <div class="avatar-placeholder">
+                <i class="fas fa-user"></i>
+              </div>
+            </div>
+            <div class="member-info">
+              <h4>سامان هوشور</h4>
+              <p class="member-role">طراح UI/UX ارشد</p>
+              <p class="member-bio">
+                متخصص طراحی تجربه کاربری با نگاه هنری و تمرکز بر سادگی و زیبایی
+              </p>
+              <div class="member-social">
+                <a href="#"><i class="fab fa-dribbble"></i></a>
+                <a href="#"><i class="fab fa-behance"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="our-process">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">فرآیند کار ما</h2>
+          <p class="section-subtitle">مراحل دقیق انجام پروژه‌ها</p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step">
+            <div class="step-number">01</div>
+            <div class="step-content">
+              <h4>تحلیل و برنامه‌ریزی</h4>
+              <p>
+                بررسی دقیق نیازهای پروژه، تحلیل بازار و رقبا، و تدوین استراتژی
+                مناسب
+              </p>
+            </div>
+          </div>
+
+          <div class="process-step">
+            <div class="step-number">02</div>
+            <div class="step-content">
+              <h4>طراحی و پروتوتایپ</h4>
+              <p>ایجاد wireframe، طراحی رابط کاربری و ساخت پروتوتایپ تعاملی</p>
+            </div>
+          </div>
+
+          <div class="process-step">
+            <div class="step-number">03</div>
+            <div class="step-content">
+              <h4>توسعه و پیاده‌سازی</h4>
+              <p>
+                برنامه‌نویسی با بهترین تکنولوژی‌ها و رعایت استانداردهای کیفی
+              </p>
+            </div>
+          </div>
+
+          <div class="process-step">
+            <div class="step-number">04</div>
+            <div class="step-content">
+              <h4>تست و بهینه‌سازی</h4>
+              <p>تست کامل عملکرد، رفع باگ‌ها و بهینه‌سازی سرعت و کارایی</p>
+            </div>
+          </div>
+
+          <div class="process-step">
+            <div class="step-number">05</div>
+            <div class="step-content">
+              <h4>راه‌اندازی و پشتیبانی</h4>
+              <p>تحویل پروژه، آموزش تیم مشتری و ارائه پشتیبانی مداوم</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Awards & Recognition -->
+    <!-- <section class="awards">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">افتخارات و تقدیرنامه‌ها</h2>
+          <p class="section-subtitle">برخی از دستاوردهای ما</p>
+        </div>
+
+        <div class="awards-grid">
+          <div class="award-item">
+            <div class="award-icon">
+              <i class="fas fa-trophy"></i>
+            </div>
+            <h4>بهترین طراحی UI/UX</h4>
+            <p>جشنواره وب ایران 2023</p>
+          </div>
+
+          <div class="award-item">
+            <div class="award-icon">
+              <i class="fas fa-medal"></i>
+            </div>
+            <h4>نوآوری در فناوری</h4>
+            <p>کنفرانس تکنولوژی 2023</p>
+          </div>
+
+          <div class="award-item">
+            <div class="award-icon">
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>برترین شرکت طراحی</h4>
+            <p>انجمن توسعه‌دهندگان ایران</p>
+          </div>
+
+          <div class="award-item">
+            <div class="award-icon">
+              <i class="fas fa-certificate"></i>
+            </div>
+            <h4>کیفیت خدمات</h4>
+            <p>استاندارد بین‌المللی ISO</p>
+          </div>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- CTA Section -->
+    <section class="about-cta">
+      <div class="container">
+        <div class="cta-content">
+          <h2>آماده همکاری با ما هستید؟</h2>
+          <p>
+            بیایید با هم تجربه دیجیتال منحصر به فردی برای کسب‌وکار شما بسازیم
+          </p>
+          <div class="cta-buttons">
+            <a href="/contact" class="btn btn-primary">
+              <span>شروع پروژه</span>
+              <i class="fas fa-rocket"></i>
+            </a>
+            <a href="/projects" class="btn btn-outline">
+              <span>مشاهده نمونه کارها</span>
+              <i class="fas fa-arrow-left"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <span class="logo-text">
+              <span class="digital">دیجیتال</span>
+              <span class="ara">آرا</span>
+            </span>
+            <p>ساخت تجربه‌های دیجیتال منحصر به فرد</p>
+          </div>
+
+          <div class="footer-links">
+            <div class="footer-column">
+              <h4>خدمات</h4>
+              <ul>
+                <li><a href="/services">طراحی وب‌سایت</a></li>
+                <li><a href="/services">توسعه اپلیکیشن</a></li>
+                <li><a href="/services">سئو و بهینه‌سازی</a></li>
+                <li><a href="/services">بازطراحی سایت</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-column">
+              <h4>شرکت</h4>
+              <ul>
+                <li><a href="/about">درباره ما</a></li>
+                <li><a href="/projects">نمونه کارها</a></li>
+                <li><a href="/contact">تماس با ما</a></li>
+                <li><a href="/">وبلاگ</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-column">
+              <h4>پشتیبانی</h4>
+              <ul>
+                <li><a href="/">مرکز راهنمایی</a></li>
+                <li><a href="/">پشتیبانی فنی</a></li>
+                <li><a href="/">قوانین و مقررات</a></li>
+                <li><a href="/">حریم خصوصی</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-copyright">
+            <p>&copy; 2024 دیجیتال آرا. تمامی حقوق محفوظ است.</p>
+          </div>
+          <div class="footer-social">
+            <a href="https://instagram.com/digital_ara" target="_blank"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="https://t.me/digital_ara" target="_blank"
+              ><i class="fab fa-telegram"></i
+            ></a>
+            <a href="https://linkedin.com/company/digital-ara" target="_blank"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+            <a href="https://twitter.com/digital_ara" target="_blank"
+              ><i class="fab fa-twitter"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="back-to-top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+  </body>
+</html>

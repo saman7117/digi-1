@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تماس با ما - دیجیتال آرا</title>
+    <meta
+      name="description"
+      content="با دیجیتال آرا در تماس باشید - متخصص طراحی وب‌سایت و اپلیکیشن"
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='images/favicon.ico') }}" />
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <a href="/">
+            <span class="logo-text">
+              <span class="digital">دیجیتال</span>
+              <span class="ara">آرا</span>
+            </span>
+          </a>
+        </div>
+
+        <ul class="nav-menu" id="nav-menu">
+          <li class="nav-item">
+            <a href="/" class="nav-link active">خانه</a>
+          </li>
+          <li class="nav-item">
+            <a href="/about" class="nav-link">درباره ما</a>
+          </li>
+          <li class="nav-item">
+            <a href="/services" class="nav-link">خدمات</a>
+          </li>
+          <li class="nav-item">
+            <a href="/projects" class="nav-link">نمونه کارها</a>
+          </li>
+          <li class="nav-item">
+            <a href="/contact" class="nav-link">تماس با ما</a>
+          </li>
+        </ul>
+        <div class="nav-toggle" id="nav-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Contact Hero -->
+    <section class="contact-hero">
+      <div class="container">
+        <div class="contact-hero-content">
+          <h1 class="page-title">تماس با ما</h1>
+          <p class="page-subtitle">
+            آماده‌ایم تا پروژه بعدی شما را به واقعیت تبدیل کنیم
+          </p>
+
+          <div class="contact-quick-info">
+            <div class="quick-info-item">
+              <div class="info-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="info-content">
+                <h4>تماس مستقیم</h4>
+                <p>0935-504-5185</p>
+              </div>
+            </div>
+
+            <div class="quick-info-item">
+              <div class="info-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="info-content">
+                <h4>ایمیل</h4>
+                <p>DigitalAraKhavaran@gmail.com</p>
+              </div>
+            </div>
+
+            <div class="quick-info-item">
+              <div class="info-icon">
+                <i class="fas fa-clock"></i>
+              </div>
+              <div class="info-content">
+                <h4>ساعات کاری</h4>
+                <p>شنبه تا پنجشنبه ۹-۱۸</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact-form-section">
+      <div class="container">
+        <div class="contact-content">
+          <div class="contact-form-wrapper">
+            <div class="form-header">
+              <h2>پروژه خود را شروع کنید</h2>
+              <p>فرم زیر را پر کنید تا در اسرع وقت با شما تماس بگیریم</p>
+            </div>
+
+            <form class="contact-form" id="contactForm" action="/contact" method="post">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="firstName"
+                    >نام <span class="required">*</span></label
+                  >
+                  <input type="text" id="firstName" name="firstName" required />
+                </div>
+                <div class="form-group">
+                  <label for="lastName"
+                    >نام خانوادگی <span class="required">*</span></label
+                  >
+                  <input type="text" id="lastName" name="lastName" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email"
+                    >ایمیل <span class="required">*</span></label
+                  >
+                  <input type="email" id="email" name="email" required />
+                </div>
+                <div class="form-group">
+                  <label for="phone"
+                    >شماره تماس <span class="required">*</span></label
+                  >
+                  <input type="tel" id="phone" name="phone" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="company">نام شرکت</label>
+                <input type="text" id="company" name="company" />
+              </div>
+
+              <div class="form-group">
+                <label for="service"
+                  >نوع خدمات مورد نیاز <span class="required">*</span></label
+                >
+                <select id="service" name="service" required>
+                  <option value="">انتخاب کنید</option>
+                  <option value="website">طراحی وب‌سایت</option>
+                  <option value="app">توسعه اپلیکیشن موبایل</option>
+                  <option value="seo">سئو و بهینه‌سازی</option>
+                  <option value="redesign">بازطراحی سایت</option>
+                  <option value="consultation">مشاوره فنی</option>
+                  <option value="other">سایر</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="budget">بودجه تقریبی پروژه</label>
+                <select id="budget" name="budget">
+                  <option value="">انتخاب کنید</option>
+                  <option value="10m-25m">۲۰ تا ۲۵ میلیون تومان</option>
+                  <option value="25m-50m">۲۵ تا ۵۰ میلیون تومان</option>
+                  <option value="50m-100m">۵۰ تا ۱۰۰ میلیون تومان</option>
+                  <option value="over-100m">بالای ۱۰۰ میلیون تومان</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="timeline">زمان‌بندی مورد نظر</label>
+                <select id="timeline" name="timeline">
+                  <option value="">انتخاب کنید</option>
+                  <option value="asap">در اسرع وقت</option>
+                  <option value="1month">ظرف یک ماه</option>
+                  <option value="3months">ظرف سه ماه</option>
+                  <option value="6months">ظرف شش ماه</option>
+                  <option value="flexible">انعطاف‌پذیر</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message"
+                  >توضیحات پروژه <span class="required">*</span></label
+                >
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="لطفاً جزئیات پروژه خود را شرح دهید..."
+                  required
+                ></textarea>
+              </div>
+
+              <!-- <div class="form-group checkbox-group">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="privacy" name="privacy" required />
+                  <span class="checkmark"></span>
+                  با <a href="#" class="link">قوانین و مقررات</a> و
+                  <a href="#" class="link">حریم خصوصی</a> موافقم
+                  <span class="required">*</span>
+                </label>
+              </div>
+
+              <div class="form-group checkbox-group">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="newsletter" name="newsletter" />
+                  <span class="checkmark"></span>
+                  مایل به دریافت اخبار و پیشنهادات ویژه هستم
+                </label>
+              </div> -->
+
+              <button
+                type="submit"
+                class="btn btn-primary btn-large send-message"
+              >
+                <i class="fas fa-paper-plane"></i>
+                ارسال پیام
+              </button>
+            </form>
+          </div>
+
+          <div class="contact-info-sidebar">
+            <div class="info-card">
+              <h3>چرا دیجیتال آرا؟</h3>
+              <ul class="feature-list">
+                <li><i class="fas fa-check"></i> مشاوره رایگان</li>
+                <li><i class="fas fa-check"></i> پشتیبانی ۲۴/۷</li>
+                <li><i class="fas fa-check"></i> گارانتی کیفیت</li>
+                <li><i class="fas fa-check"></i> تحویل به موقع</li>
+                <li><i class="fas fa-check"></i> قیمت مناسب</li>
+              </ul>
+            </div>
+
+            <div class="info-card">
+              <h3>راه‌های ارتباطی</h3>
+              <div class="contact-methods">
+                <a href="tel:+989355045185" class="contact-method">
+                  <i class="fas fa-phone"></i>
+                  <span>0935-504-5185</span>
+                </a>
+                <a href="mailto:DigitalAraKhavaran@gmail.com" class="contact-method">
+                  <i class="fas fa-envelope"></i>
+                  <span>DigitalAraKhavaran@gmail.com</span>
+                </a>
+                <a
+                  href="https://wa.me/989155105185"
+                  class="contact-method"
+                  target="_blank"
+                >
+                  <i class="fab fa-whatsapp"></i>
+                  <span>واتساپ</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <h3>شبکه‌های اجتماعی</h3>
+              <div class="social-links">
+                <a
+                  href="https://instagram.com/digital_ara"
+                  target="_blank"
+                  class="social-link instagram"
+                >
+                  <i class="fab fa-instagram"></i>
+                  <span>اینستاگرام</span>
+                </a>
+                <a
+                  href="https://t.me/digital_ara"
+                  target="_blank"
+                  class="social-link telegram"
+                >
+                  <i class="fab fa-telegram"></i>
+                  <span>تلگرام</span>
+                </a>
+                <a
+                  href="https://linkedin.com/company/digital-ara"
+                  target="_blank"
+                  class="social-link linkedin"
+                >
+                  <i class="fab fa-whatsapp"></i>
+                  <span>واتساپ</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>سوالات متداول</h2>
+          <p>پاسخ سوالات رایج در ارتباط با خدمات ما</p>
+        </div>
+
+        <div class="faq-grid">
+          <div class="faq-item">
+            <button class="faq-question">
+              <h4>مدت زمان طراحی یک وب‌سایت چقدر است؟</h4>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                مدت زمان طراحی بستگی به پیچیدگی پروژه دارد. یک سایت ساده ۱-۲
+                هفته، یک سایت متوسط ۳-۴ هفته و پروژه‌های پیچیده ۶-۸ هفته زمان
+                می‌برد.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <h4>آیا پس از تحویل پروژه پشتیبانی ارائه می‌دهید؟</h4>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                بله، ما 1 ماه پشتیبانی رایگان ارائه می‌دهیم که شامل رفع باگ‌ها و
+                به‌روزرسانی‌های امنیتی می‌شود. پس از آن نیز نیرو های خبره ما در خدمت شما برای رفع اشکالات هستند .
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <h4>هزینه طراحی وب‌سایت چقدر است؟</h4>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                هزینه بستگی به نوع و پیچیدگی پروژه دارد. ما مشاوره رایگان ارائه
+                می‌دهیم تا بهترین گزینه متناسب با بودجه شما را پیشنهاد کنیم.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <h4>آیا سایت طراحی شده واکنشگرا (Responsive) است؟</h4>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                بله، تمامی سایت‌های ما کاملاً واکنشگرا هستند و روی تمامی
+                دستگاه‌ها از موبایل تا دسکتاپ به درستی نمایش داده می‌شوند.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <span class="logo-text">
+              <span class="digital">دیجیتال</span>
+              <span class="ara">آرا</span>
+            </span>
+            <p>ساخت تجربه‌های دیجیتال منحصر به فرد</p>
+          </div>
+
+          <div class="footer-links">
+            <div class="footer-column">
+              <h4>خدمات</h4>
+              <ul>
+                <li><a href="/services">طراحی وب‌سایت</a></li>
+                <li><a href="/services">توسعه اپلیکیشن</a></li>
+                <li><a href="/services">سئو و بهینه‌سازی</a></li>
+                <li><a href="/services">بازطراحی سایت</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-column">
+              <h4>شرکت</h4>
+              <ul>
+                <li><a href="/about">درباره ما</a></li>
+                <li><a href="/projects">نمونه کارها</a></li>
+                <li><a href="/contact">تماس با ما</a></li>
+                <li><a href="/">وبلاگ</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-column">
+              <h4>پشتیبانی</h4>
+              <ul>
+                <li><a href="/">مرکز راهنمایی</a></li>
+                <li><a href="/">پشتیبانی فنی</a></li>
+                <li><a href="/">قوانین و مقررات</a></li>
+                <li><a href="/">حریم خصوصی</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-copyright">
+            <p>&copy; 2024 دیجیتال آرا. تمامی حقوق محفوظ است.</p>
+          </div>
+          <div class="footer-social">
+            <a href="https://instagram.com/digital_ara" target="_blank"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="https://t.me/digital_ara" target="_blank"
+              ><i class="fab fa-telegram"></i
+            ></a>
+            <a href="https://linkedin.com/company/digital-ara" target="_blank"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+            <a href="https://twitter.com/digital_ara" target="_blank"
+              ><i class="fab fa-twitter"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="back-to-top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+  </body>
+</html>
